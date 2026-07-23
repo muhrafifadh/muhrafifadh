@@ -37,7 +37,6 @@ const rafif = {
     "Debug and optimize under real production load"
   ],
   philosophy: "Boring architecture, exciting outcomes.",
-  currentlyLearning: ["System Design", "Distributed Systems", "Kubernetes", "Event-Driven Architecture"]
 }
 ```
 
