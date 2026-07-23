@@ -5,7 +5,7 @@
 
 <!-- ================= TYPING EFFECT ================= -->
 <a href="https://github.com/muhrafifadh">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;React+%2B+Spring+Boot+%2B+Golang;Building+CRM+%26+Warehouse+ERP+Systems;Clean+Architecture+%7C+Scalable+Backends;AI-Assisted+Engineering+Workflow" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=000000&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;React+%2B+Spring+Boot+%2B+Golang;Building+CRM+%26+Warehouse+ERP+Systems;Clean+Architecture+%7C+Scalable+Backends;AI-Assisted+Engineering+Workflow" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -160,14 +160,9 @@ const rafif = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=muhrafifadh&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=7C3AED&text_color=C9D1D9"/>
 <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=muhrafifadh&theme=github-dark-blue&hide_border=true&background=0D1117"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhrafifadh&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF"/>
-
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhrafifadh&theme=react-dark&bg_color=0D1117&color=58A6FF&line=7C3AED&point=22C55E&hide_border=true"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=muhrafifadh&theme=darkhub&no-frame=true&row=1&column=6"/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=muhrafifadh&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS)
 
@@ -188,21 +183,7 @@ const rafif = {
 | **Performance** | Caching strategy (Redis), query tuning, N+1 elimination |
 | **Testing** | Unit & integration testing practices, contract validation |
 | **Cloud/DevOps** | Docker containerization, CI/CD via GitHub Actions, AWS basics |
-| **System Design** | Designing for real business workflows: CRM pipelines, inventory consistency |
-
-<br/>
-
-## 🧭 Current Learning Roadmap
-
-```
-[✓] Relational Database Design       ████████████████████ 100%
-[✓] REST API Architecture            ████████████████████ 100%
-[~] System Design Fundamentals       ███████████████░░░░░  75%
-[~] Distributed Systems              ████████████░░░░░░░░  60%
-[~] Kubernetes                       ██████████░░░░░░░░░░  50%
-[ ] Event-Driven Architecture        ██████░░░░░░░░░░░░░░  30%
-[ ] Observability (metrics/tracing)  ████░░░░░░░░░░░░░░░░  20%
-```
+| **System Design** | Designing for real business workflows |
 
 <br/>
 
