@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ================= HERO BANNER ================= -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:000000&height=220&section=header&text=Muhammad%20Rafif%20Adh&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20React%20%C2%B7%20Go%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descAlignY=58&descSize=18&descColor=FFFFFF"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:000000&height=220&section=header&text=Muhammad%20Rafif%20Fadhil%20Naufal&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20React%20%C2%B7%20Go%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descAlignY=58&descSize=18&descColor=FFFFFF"/>
 
 <!-- ================= TYPING EFFECT ================= -->
 <a href="https://github.com/muhrafifadh">
