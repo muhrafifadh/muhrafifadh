@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ================= HERO BANNER ================= -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:161B22&height=220&section=header&text=Muhammad%20Rafif%20Adh&fontSize=42&fontColor=58A6FF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20React%20%C2%B7%20Go%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descAlignY=58&descSize=18&descColor=7C3AED"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:2563EB&height=220&section=header&text=Muhammad%20Rafif%20Fadhil%20N&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20React%20%C2%B7%20Go%20%C2%B7%20Spring%20Boot%20%C2%B7%20PostgreSQL&descAlignY=58&descSize=18&descColor=FFFFFF"/>
 
 <!-- ================= TYPING EFFECT ================= -->
 <a href="https://github.com/muhrafifadh">
@@ -235,5 +235,5 @@ I'm working toward making my projects genuinely contributor-friendly. If you lan
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:161B22,100:0D1117&height=100&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:1E3A8A&height=100&section=footer"/>
 </div>
