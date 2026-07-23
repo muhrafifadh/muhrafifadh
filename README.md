@@ -11,7 +11,7 @@
 <br/>
 
 <a href="https://www.linkedin.com/in/muhrafiffn/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:[email protected]"><img src="https://img.shields.io/badge/Email-58A6FF?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:muh.rafiffn1@gmail.com"><img src="https://img.shields.io/badge/Email-58A6FF?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <!--
 <a href="https://your-portfolio-url.com"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="https://twitter.com/your_handle"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
@@ -194,7 +194,7 @@ const rafif = {
 | Platform | Link |
 |---|---|
 | 💼 LinkedIn | [linkedin.com/in/muhrafiffn](https://www.linkedin.com/in/muhrafiffn/) |
-| 📧 Email | [email protected] |
+| 📧 Email | muh.rafiffn1@gmail.com |
 <!--
 | 🌐 Portfolio | *[add your portfolio URL]* |
 | 🐦 X / Twitter | *[add if applicable]* |
